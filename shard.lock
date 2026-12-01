@@ -7,7 +7,7 @@ shards:
 
   action-controller:
     git: https://github.com/spider-gazelle/action-controller.git
-    version: 9.4.3
+    version: 9.6.1
 
   active-model:
     git: https://github.com/spider-gazelle/active-model.git
@@ -19,15 +19,15 @@ shards:
 
   awscr-s3:
     git: https://github.com/taylorfinnell/awscr-s3.git
-    version: 0.11.0
+    version: 0.12.0
 
   awscr-signer:
     git: https://github.com/taylorfinnell/awscr-signer.git
-    version: 0.9.0
+    version: 0.10.0
 
   azblob:
     git: https://github.com/spider-gazelle/azblob.cr.git
-    version: 0.1.0
+    version: 0.1.1
 
   backtracer:
     git: https://github.com/sija/backtracer.cr.git
@@ -59,11 +59,11 @@ shards:
 
   debug:
     git: https://github.com/sija/debug.cr.git
-    version: 2.0.4
+    version: 2.1.0
 
   dns:
     git: https://github.com/spider-gazelle/dns.git
-    version: 1.6.2
+    version: 1.9.0
 
   dtls:
     git: https://github.com/spider-gazelle/crystal-dtls.git
@@ -127,11 +127,11 @@ shards:
 
   json-schema:
     git: https://github.com/spider-gazelle/json-schema.git
-    version: 2.1.2
+    version: 2.1.4
 
   jwt:
     git: https://github.com/crystal-community/jwt.git
-    version: 1.7.2
+    version: 1.8.0
 
   log_helper:
     git: https://github.com/spider-gazelle/log_helper.git
@@ -139,7 +139,7 @@ shards:
 
   lucky_router:
     git: https://github.com/luckyframework/lucky_router.git
-    version: 0.6.2+git.commit.fb9ee92d12dc1bf24a309a5c1f9aeb07a68ecfe2
+    version: 0.6.2+git.commit.c11f382fe5ebe50955af48557f40c2889742347d
 
   murmur3:
     git: https://github.com/aca-labs/murmur3.git
@@ -167,7 +167,7 @@ shards:
 
   pg:
     git: https://github.com/will/crystal-pg.git
-    version: 0.31.0
+    version: 0.32.0
 
   pg-orm:
     git: https://github.com/spider-gazelle/pg-orm.git
@@ -183,7 +183,7 @@ shards:
 
   placeos-driver:
     git: https://github.com/placeos/driver.git
-    version: 8.1.7
+    version: 8.2.0
 
   placeos-log-backend:
     git: https://github.com/place-labs/log-backend.git
@@ -191,7 +191,7 @@ shards:
 
   placeos-models:
     git: https://github.com/placeos/models.git
-    version: 9.123.6
+    version: 9.124.0
 
   placeos-resource:
     git: https://github.com/place-labs/resource.git
