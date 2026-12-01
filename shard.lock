@@ -63,7 +63,7 @@ shards:
 
   dns:
     git: https://github.com/spider-gazelle/dns.git
-    version: 1.9.0
+    version: 1.9.1
 
   dtls:
     git: https://github.com/spider-gazelle/crystal-dtls.git
@@ -155,7 +155,7 @@ shards:
 
   openssl_ext:
     git: https://github.com/spider-gazelle/openssl_ext.git
-    version: 2.8.5
+    version: 2.9.0
 
   pars: # Overridden
     git: https://github.com/spider-gazelle/pars.git
