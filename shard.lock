@@ -155,7 +155,7 @@ shards:
 
   openssl_ext:
     git: https://github.com/spider-gazelle/openssl_ext.git
-    version: 2.9.0
+    version: 2.10.0
 
   pars: # Overridden
     git: https://github.com/spider-gazelle/pars.git
@@ -191,7 +191,7 @@ shards:
 
   placeos-models:
     git: https://github.com/placeos/models.git
-    version: 9.124.0
+    version: 9.125.0
 
   placeos-resource:
     git: https://github.com/place-labs/resource.git
