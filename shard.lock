@@ -63,7 +63,7 @@ shards:
 
   dns:
     git: https://github.com/spider-gazelle/dns.git
-    version: 1.9.2
+    version: 1.9.3
 
   dtls:
     git: https://github.com/spider-gazelle/crystal-dtls.git
