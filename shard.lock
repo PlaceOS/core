@@ -127,7 +127,7 @@ shards:
 
   jwt:
     git: https://github.com/crystal-community/jwt.git
-    version: 2.1.0
+    version: 2.2.0
 
   log_helper:
     git: https://github.com/spider-gazelle/log_helper.git
@@ -147,7 +147,7 @@ shards:
 
   office365:
     git: https://github.com/placeos/office365.git
-    version: 1.27.2
+    version: 1.29.1
 
   openssl_ext:
     git: https://github.com/spider-gazelle/openssl_ext.git
@@ -171,7 +171,7 @@ shards:
 
   place_calendar:
     git: https://github.com/placeos/calendar.git
-    version: 4.30.1
+    version: 4.32.1
 
   placeos-core-client:
     git: https://github.com/placeos/core-client.git
@@ -187,7 +187,7 @@ shards:
 
   placeos-models:
     git: https://github.com/placeos/models.git
-    version: 9.128.1
+    version: 9.129.1
 
   placeos-resource:
     git: https://github.com/place-labs/resource.git
