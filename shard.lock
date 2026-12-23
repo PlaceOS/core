@@ -7,7 +7,7 @@ shards:
 
   action-controller:
     git: https://github.com/spider-gazelle/action-controller.git
-    version: 9.6.2
+    version: 9.6.3
 
   active-model:
     git: https://github.com/spider-gazelle/active-model.git
@@ -134,8 +134,8 @@ shards:
     version: 1.0.3
 
   lucky_router:
-    git: https://github.com/stakach/lucky_router.git
-    version: 0.6.3+git.commit.e9509ad719860ac16d1d7f66e10517183c12cb7d
+    git: https://github.com/luckyframework/lucky_router.git
+    version: 0.6.3+git.commit.bdb077846836cb7e5b60608f8917e02794e06f0a
 
   murmur3:
     git: https://github.com/aca-labs/murmur3.git
